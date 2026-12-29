@@ -1,0 +1,12 @@
+Git and GitHub Training
+
+Git is a Version Control System.
+Git helps us track changes in our files.
+Git allows us to manage different versions of a project.
+
+Basic Git Commands:
+1. git init
+2. git status
+3. git add
+4. git commit
+5. git log
