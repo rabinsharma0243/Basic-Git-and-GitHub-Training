@@ -10,3 +10,6 @@ Basic Git Commands:
 3. git add
 4. git commit
 5. git log
+
+Git tracks changes in files.
+This is my first Git practice project.
